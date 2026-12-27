@@ -2,11 +2,11 @@ name: Website
 
 # Builds the website and puts it on GitHub Pages, at https://<owner>.github.io/<repository>/.
 # In the repository's settings, Pages must take its source from GitHub Actions.
+# Only a push to main deploys: there is no way to start it by hand from another branch.
 on:
   push:
     branches: [main]
     paths: ["website/**", ".github/workflows/pages.yml"]
-  workflow_dispatch:
 
 permissions:
   contents: read
