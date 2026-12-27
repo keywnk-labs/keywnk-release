@@ -38,7 +38,12 @@ function Home() {
 				<Preview />
 			</main>
 			<footer className="mt-auto flex items-center justify-between border-t border-(--line) py-5 text-sm text-(--sea-ink-soft)">
-				<p>© {new Date().getFullYear()} keywnk</p>
+				<p>
+					© {new Date().getFullYear()} keywnk ·{" "}
+					<a href="/privacy" className="nav-link py-2">
+						Privacy
+					</a>
+				</p>
 				<a href="#top" className="nav-link gap-1.5 py-2 font-semibold">
 					Back to top
 					<svg
