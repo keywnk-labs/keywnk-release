@@ -1,0 +1,43 @@
+name: Website
+
+# Builds the website and puts it on GitHub Pages, at https://<owner>.github.io/<repository>/.
+# In the repository's settings, Pages must take its source from GitHub Actions.
+on:
+  push:
+    branches: [main]
+    paths: ["website/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - name: Build
+        working-directory: website
+        env:
+          # The site is under the name of the repository there, not at the root of a domain.
+          SITE_BASE: /${{ github.event.repository.name }}
+        run: |
+          bun install --frozen-lockfile
+          bun run build
+          # No Jekyll: it would leave out files whose names begin with an underscore.
+          touch dist/client/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: website/dist/client
+      - id: deploy
+        uses: actions/deploy-pages@v4

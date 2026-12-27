@@ -1,7 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { spring, stagger } from "motion";
 import { animate } from "motion/mini";
 import { type ChangeEvent, type ToggleEvent, useEffect, useRef } from "react";
+import { asset } from "#/base";
 
 export const Route = createFileRoute("/")({ component: Home });
 
@@ -14,7 +15,7 @@ function Home() {
 			>
 				<div className="flex items-center gap-2 text-xl font-extrabold tracking-tight sm:text-2xl">
 					<img
-						src="/favicon.ico"
+						src={asset("favicon.ico")}
 						alt=""
 						width="36"
 						height="36"
@@ -40,9 +41,9 @@ function Home() {
 			<footer className="mt-auto flex items-center justify-between border-t border-(--line) py-5 text-sm text-(--sea-ink-soft)">
 				<p>
 					© {new Date().getFullYear()} keywnk ·{" "}
-					<a href="/privacy" className="nav-link py-2">
+					<Link to="/privacy" className="nav-link py-2">
 						Privacy
-					</a>
+					</Link>
 				</p>
 				<a href="#top" className="nav-link gap-1.5 py-2 font-semibold">
 					Back to top
@@ -227,24 +228,24 @@ function Screenshots() {
 			<picture className="workspace">
 				<source
 					media="(prefers-color-scheme: dark)"
-					srcSet="/workspace-dark.png"
+					srcSet={asset("workspace-dark.png")}
 				/>
 				<img
 					width="960"
 					height="640"
-					src="/workspace.png"
+					src={asset("workspace.png")}
 					alt="A coding agent shows a TypeScript fix for duplicate commands and reports the regression test results"
 				/>
 			</picture>
 			<picture className="commands">
 				<source
 					media="(prefers-color-scheme: dark)"
-					srcSet="/commands-dark.png"
+					srcSet={asset("commands-dark.png")}
 				/>
 				<img
 					width="960"
 					height="640"
-					src="/commands.png"
+					src={asset("commands.png")}
 					alt="The keyboard launcher shows pinned apps, folders, and recent commands alongside a color preview"
 				/>
 			</picture>

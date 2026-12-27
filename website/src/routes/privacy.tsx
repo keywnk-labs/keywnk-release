@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { asset } from "#/base";
 
 export const Route = createFileRoute("/privacy")({
 	head: () => ({ meta: [{ title: "Privacy policy — keywnk" }] }),
@@ -152,7 +153,7 @@ function Privacy() {
 					className="flex items-center gap-2 text-xl font-extrabold tracking-tight sm:text-2xl"
 				>
 					<img
-						src="/favicon.ico"
+						src={asset("favicon.ico")}
 						alt=""
 						width="36"
 						height="36"
