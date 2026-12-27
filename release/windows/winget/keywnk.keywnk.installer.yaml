@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+PackageIdentifier: keywnk.keywnk
+PackageVersion: 0.32.0
+InstallerType: inno
+Scope: user
+InstallModes:
+- interactive
+- silent
+UpgradeBehavior: install
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/keywnk/keywnk/releases/download/v0.32.0/keywnk-0.32.0-windows-x64-setup.exe
+  InstallerSha256: 82DE7E81CD223A5225F36F65858F965CB1D94B5BF1EA7572C070F8AFC60C6FD6
+ManifestType: installer
+ManifestVersion: 1.6.0
