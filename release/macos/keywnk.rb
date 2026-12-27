@@ -1,9 +1,9 @@
-# Homebrew cask for keywnk. The release workflow fills in 0.32.0 and
-# a64c4168477417476cdfff7fab26ad396862dea96e97da276325867fe5f74910 and attaches the result to the release; copy it to a tap
+# Homebrew cask for keywnk. dmg.sh fills in 0.33.0 and 514dd76b3efe082f6d964aa15f0f2b3d56e21bf641e78187e0331084918fd3ae, and
+# the release workflow attaches the result to the release; copy it to a tap
 # (e.g. homebrew-tap/Casks/keywnk.rb) to publish it.
 cask "keywnk" do
-  version "0.32.0"
-  sha256 "a64c4168477417476cdfff7fab26ad396862dea96e97da276325867fe5f74910"
+  version "0.33.0"
+  sha256 "514dd76b3efe082f6d964aa15f0f2b3d56e21bf641e78187e0331084918fd3ae"
 
   url "https://github.com/keywnk/keywnk/releases/download/v#{version}/keywnk-#{version}-macos-universal.dmg"
   name "keywnk"
