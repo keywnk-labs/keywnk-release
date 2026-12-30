@@ -1,18 +1,18 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
 PackageIdentifier: keywnk.keywnk
-PackageVersion: 0.33.0
+PackageVersion: 0.35.0
 PackageLocale: en-US
 Publisher: keywnk
 PublisherUrl: https://github.com/keywnk/keywnk
 PackageName: keywnk
 PackageUrl: https://github.com/keywnk/keywnk
 License: Proprietary
-LicenseUrl: https://github.com/keywnk/keywnk/blob/v0.33.0/LICENSE
+LicenseUrl: https://github.com/keywnk/keywnk/blob/v0.35.0/LICENSE
 ShortDescription: Keyboard launcher for files, apps, commands and plugins.
 Tags:
 - launcher
 - productivity
 - keyboard
-ReleaseNotesUrl: https://github.com/keywnk/keywnk/releases/tag/v0.33.0
+ReleaseNotesUrl: https://github.com/keywnk/keywnk/releases/tag/v0.35.0
 ManifestType: defaultLocale
 ManifestVersion: 1.6.0
