@@ -6,7 +6,7 @@ export const Route = createFileRoute("/privacy")({
 	component: Privacy,
 });
 
-const ISSUES = "https://github.com/keywnk/keywnk/issues";
+const ISSUES = "https://github.com/keywnk-labs/keywnk/issues";
 
 interface Policy {
 	lang: string;
